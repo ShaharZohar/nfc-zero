@@ -1,0 +1,21 @@
+[Unit]
+Description=NFC-ZERO Portable RC522 NFC Reader, Writer & Cloner
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=zull
+Group=zull
+WorkingDirectory=/home/zull/nfc-zero
+ExecStart=/home/zull/nfc-zero/.venv/bin/python -m nfc_zero.main --config /home/zull/nfc-zero/config.yaml --no-tui --web
+Restart=on-failure
+RestartSec=5
+
+# Protect 512 MB LPDDR2 RAM on M5Stack Cardputer Zero
+MemoryMax=160M
+MemoryHigh=128M
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target

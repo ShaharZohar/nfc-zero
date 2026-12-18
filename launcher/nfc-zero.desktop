@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=NFC-ZERO
+Comment=RFID-RC522 NFC Reader, Writer & Cloner
+Exec=/usr/local/bin/nfc-zero
+Icon=share/images/nfc_zero_100.png
+Terminal=true
+Categories=Utility;
+StartupNotify=false

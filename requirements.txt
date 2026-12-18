@@ -1,0 +1,9 @@
+# Core config & TUI
+PyYAML>=6.0
+rich>=13.7.0
+
+# Optional local web companion UI (lightweight for 512 MB Cardputer Zero)
+Flask>=3.0.0
+
+# Hardware SPI (installed via apt python3-spidev on Raspberry Pi OS; optional on macOS/dev)
+# spidev>=3.6

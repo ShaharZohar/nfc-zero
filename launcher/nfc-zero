@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+cd "${NFC_ZERO_DIR:-$HOME/nfc-zero}" || exit 1
+.venv/bin/python -m nfc_zero.main --web
+code=$?
+if [ $code -ne 0 ]; then
+  echo ""
+  echo "Exited ($code). Press Enter..."
+  read -r
+fi
