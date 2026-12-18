@@ -9,6 +9,12 @@
   320×170 Rich TUI • Pure-Python MFRC522 SPI Driver • Companion Web UI • APPLaunch Integration • Flipper Zero <code>.nfc</code> Support
 </p>
 
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT"></a>
+  <img src="https://img.shields.io/badge/Hardware-M5Stack%20Cardputer%20Zero-0ea5e9.svg" alt="M5Stack Cardputer Zero">
+  <img src="https://img.shields.io/badge/NFC-RFID--RC522%2013.56MHz-10b981.svg" alt="RFID-RC522 13.56MHz">
+</p>
+
 ---
 
 ## Screenshots
