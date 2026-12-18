@@ -30,6 +30,9 @@
 
 ---
 
+<img width="1600" height="1439" alt="WhatsApp Image 2026-12-18 at 09 45 58" src="https://github.com/user-attachments/assets/34112c52-92f2-49ab-8aca-5d12dee7fb28" />
+
+
 ## Why NFC-ZERO?
 
 The Cardputer Zero's built-in NFC menu and `BruceCardputerZero` probe for the official M5Stack **ST25R3916** NFC Cap, which causes *"NFC Cap unavailable"* or *"cannot claim NFC CS GPIO22"* when using a generic blue **RFID-RC522 (MFRC522)** module.
